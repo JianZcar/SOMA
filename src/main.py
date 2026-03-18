@@ -8,7 +8,7 @@ from fastapi import FastAPI, HTTPException, UploadFile, File
 from typing import Dict
 
 # --- CONFIG ---
-MAX_SLOTS = 9
+MAX_SLOTS = 12
 ACTIVE_PROCESSES: Dict[int, int] = {}
 
 def parse_tripinfo(tripinfo_path: str):
